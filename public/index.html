@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LiveKit Room App</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>LiveKit Room App</h1>
+        <p id="status">Not connected.</p>
+      </header>
+
+      <form id="join-form" class="join-form">
+        <label>
+          Identity
+          <input id="identity" name="identity" required placeholder="soham" />
+        </label>
+        <label>
+          Room
+          <input id="room" name="room" required placeholder="demo-room" />
+        </label>
+        <label>
+          Display name (optional)
+          <input id="name" name="name" placeholder="Soham" />
+        </label>
+
+        <div class="actions">
+          <button id="join-btn" type="submit">Join Room</button>
+          <button id="leave-btn" type="button" disabled>Leave</button>
+        </div>
+      </form>
+
+      <section class="columns">
+        <div>
+          <h2>Local</h2>
+          <div id="local-participant" class="participant-grid"></div>
+        </div>
+        <div>
+          <h2>Remote</h2>
+          <div id="remote-participants" class="participant-grid"></div>
+        </div>
+      </section>
+
+      <div id="audio-sink" class="audio-sink"></div>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

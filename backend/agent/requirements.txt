@@ -1,0 +1,12 @@
+# LiveKit Agent Dependencies
+livekit>=0.17.0
+livekit-agents>=0.10.0
+livekit-plugins-deepgram>=0.6.0
+livekit-plugins-openai>=0.7.0
+livekit-plugins-silero>=0.6.0
+
+# Environment & Utilities
+python-dotenv>=1.0.0
+
+# Logging (optional)
+coloredlogs>=15.0.1
